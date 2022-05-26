@@ -7,4 +7,5 @@ En este proyecto realizaremos una Scape Room, en la que para llegar a ganar habr
 #### DIAGRAMA DE FLUJO
 
 Este diagrama representa el funcionamiento del programa
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/diagramadeflujo.png)
