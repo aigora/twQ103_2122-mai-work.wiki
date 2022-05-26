@@ -14,7 +14,7 @@ Este diagrama representa el funcionamiento que tiene el programa realizada.
 
 ### FUNCIONES DEL PROGRAMA
 
- 
+MENÚ
 
 ### NIVEL FÁCIL
 ##### PRUEBA 1: OPERACIONES 
