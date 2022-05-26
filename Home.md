@@ -4,14 +4,14 @@ Welcome to the twQ103_2122-mai-work wiki!
 
 En este proyecto realizaremos una Scape Room, en la que para llegar a ganar habrá que ir superando pruebas como si fuesen niveles. Este es el funcionamiento de cualquier Scape Room, donde para escapar de la habitación hay que ir pasando unas pruebas hasta conseguir la llave que nos haga poder salir de ella. Por lo tanto, el mecanismo será el mismo pero en vez de escapar físicamente de una habitación, virtualmente.
 
-###### DIAGRAMA DE FLUJO
+#### DIAGRAMA DE FLUJO
 
 Este diagrama representa el funcionamiento del programa
 
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/diagramadeflujo.png)
 
-###### FUNCIONES DEL PROGRAMA
+#### FUNCIONES DEL PROGRAMA
 
-###### NIVEL FÁCIL
+#### NIVEL FÁCIL
 
-###### NIVEL DIFÍCIL
+#### NIVEL DIFÍCIL
