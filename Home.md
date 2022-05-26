@@ -10,7 +10,11 @@ Este diagrama representa el funcionamiento del programa
 
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/diagramadeflujo.png)
 
-#### **FUNCIONES DEL PROGRAMA**
+####
+
+#### FUNCIONES DEL PROGRAMA
+
+ 
 
 #### NIVEL FÁCIL
 
