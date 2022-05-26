@@ -34,3 +34,5 @@ Este diagrama representa el funcionamiento que tiene el programa realizada.
 
 ##### PRUEBA 5: LETRA DESAPARECIDA
 
+### LIBRERÍAS UTILIZADAS
+
