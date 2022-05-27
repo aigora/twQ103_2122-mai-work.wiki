@@ -14,7 +14,12 @@ Este diagrama representa el funcionamiento que tiene el programa realizada.
 
 ### FUNCIONES DEL PROGRAMA
 
-MENÚ
+INICIO USUARIOS
+
+
+MENU INICIO
+
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/menudeinicio.png)
 
 ### NIVEL FÁCIL
 ##### PRUEBA 1: OPERACIONES 
