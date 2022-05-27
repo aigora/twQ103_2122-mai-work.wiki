@@ -102,6 +102,15 @@ Pulse C, para palabra 3, responda en minúsculas.
 FIN DEL SCAPE ROOM
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/pantallafinjuego.png)
 
+### PUNTUACIÓN
+
+Cada jugador empieza la partida con 200 puntos.
+
+Cada respuesta incorrecta restara 10 puntos.
+
+Al final del juego aparecerá la puntuación final.
+ 
+
 ### FUNCIONES DE LAS PRUEBAS
 
 `int operacionesmat()`
