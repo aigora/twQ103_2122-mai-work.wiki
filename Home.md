@@ -20,41 +20,61 @@ INICIO USUARIOS
 
 MENÚ INICIO
 El menú dará la bienvenida al usuario.
+
 1.-Opción A, puedes iniciar sesión como nuevo usuario.
+
 2.-Opción B, eliges nuevo nivel de dificultad.
+
 3.-Opción C, te dicen las instrucciones del scape room.
+
 4.-Opción S, salir
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/menudeinicio.png)
 Inicio de sesión correcto
+
 Se introduce el nombre del usuario, y la clave elegida.
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/opcionamenuiniciocorrecto.png)
 Usuario no encontrado o clave errónea.
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/iniciosesionusuarioclavemal.png)
 ELEGIR NIVEL DE DIFICULTAD
+
 Pulsar 1, nivel fácil.
+
 Pulsar 2, nivel difícil.
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/niveldedificultad.png)
 ### NIVEL FÁCIL
 ##### PRUEBA 1: OPERACIONES 
+
 Al leer el primer enunciado, se muestra la operación a realizar.
+
 Se realizan el resto de operaciones del mismo modo que la primera.
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion2.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion3.png)
 ##### PRUEBA 2: ENIGMAS
+
 En esta prueba, hay que resolver el enigma.
+
 Pulse A, para enigma 1, responda en minúsculas.
+
 Pulse B, para enigma 2, responda en minúsculas.
+
 Pulse C, para enigma 3, responda en minúsculas.
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2menu.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma1.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma2(1).png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma3.png)
 ##### PRUEBA 3: LETRAS DESORDENADAS
 La tercera prueba, consiste en reordenar, las letras dadas, de forma coherente, para obtener una palabra del vocablo español.
+
 Pulse A, para palabra 1, responda en minúsculas.
+
 Pulse B, para palabra 2, responda en minúsculas.
+
 Pulse C, para palabra 3, responda en minúsculas.
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3menu.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3palabra1.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3palabra2.png)
@@ -62,39 +82,58 @@ Pulse C, para palabra 3, responda en minúsculas.
 ### NIVEL DIFÍCIL 
 ##### PRUEBA 1: OPERACIONES 
 Al leer el primer enunciado, se muestra la operación a realizar.
+
 Se realizan el resto de operaciones del mismo modo que la primera.
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion2.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion3.png)
 ##### PRUEBA 2: ENIGMAS
 En esta prueba, hay que resolver el enigma.
+
 Pulse A, para enigma 1, responda en minúsculas.
+
 Pulse B, para enigma 2, responda en minúsculas.
+
 Pulse C, para enigma 3, responda en minúsculas.
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2menu.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma1.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma2(1).png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma3.png)
 ##### PRUEBA 3: LETRAS DESORDENADAS
 La tercera prueba, consiste en reordenar, las letras dadas, de forma coherente, para obtener una palabra del vocablo español.
+
 Pulse A, para palabra 1, responda en minúsculas.
+
 Pulse B, para palabra 2, responda en minúsculas.
+
 Pulse C, para palabra 3, responda en minúsculas.
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3menu.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3palabra1.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3palabra2.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3palabra.png)
 ##### PRUEBA 4: NÚMERO ALEATORIO
+
 Esta prueba consiste en introducir dos números de manera coherente y lógica.
+
 Introduzca número 1
+
 Introduzca número 2
 (...)
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba4.png)
 ##### PRUEBA 5: LETRA DESAPARECIDA
+
 Al llegar a la última prueba, debemos escribir la letra que falta en la palabra dada, de manera que tenga un sentido lógico.
+
 Pulse A, para palabra 1, responda en minúsculas.
+
 Pulse B, para palabra 2, responda en minúsculas.
+
 Pulse C, para palabra 3, responda en minúsculas.
+
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba5menuincio.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba5palabra1.png)
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba5palabra2.png)
