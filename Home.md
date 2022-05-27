@@ -22,6 +22,11 @@ MENÚ INICIO
 
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/menudeinicio.png)
 
+
+
+Usuario no encontrado o clave erronea
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/iniciosesionusuarioclavemal.png)
+
 ### NIVEL FÁCIL
 ##### PRUEBA 1: OPERACIONES 
 
