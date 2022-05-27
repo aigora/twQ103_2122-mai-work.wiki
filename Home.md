@@ -102,6 +102,19 @@ Pulse C, para palabra 3, responda en minúsculas.
 FIN DEL SCAPE ROOM
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/pantallafinjuego.png)
 
+### FUNCIONES DE LAS PRUEBAS
+
+`int operacionesmat()`
+Esta funcion contiene el desarrollo de la primera prueba: Operaciones matemáticas.
+`int enigmas ()`
+Esta funcion contiene el desarrollo de la segunda prueba: Enigmas.
+`int palabdes()`
+Esta funcion contiene el desarrollo de la tercera prueba: Palabras desordenadas.
+`int dadosiguales()`
+Esta funcion contiene el desarrollo de la cuarta prueba: Números aleatorios.
+`int letraperdida ()`
+Esta funcion contiene el desarrollo de la última prueba: Letra pérdida.
+
 ### LIBRERÍAS UTILIZADAS
 <stdlib.h>
 Se utiliza de manera estándar, con frecuencia, en la asignación de punteros de memoria.
