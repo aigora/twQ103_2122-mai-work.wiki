@@ -16,8 +16,9 @@ Este diagrama representa el funcionamiento que tiene el programa realizada.
 
 INICIO USUARIOS
 
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/entradaalscaperoom.png)
 
-MENU INICIO
+MENÚ INICIO
 
 ![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/menudeinicio.png)
 
