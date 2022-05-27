@@ -32,13 +32,20 @@ ELEGIR NIVEL DE DIFICULTAD
 
 ### NIVEL FÁCIL
 ##### PRUEBA 1: OPERACIONES 
-
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion.png)
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion2.png)
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba1operacion3.png)
 ##### PRUEBA 2: ENIGMAS
-
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2menu.png)
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma1.png)
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma2(1).png)
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba2enigma3.png)
 ##### PRUEBA 3: LETRAS DESORDENADAS
-
-### NIVEL DIFÍCIL
-##### PRUEBA 1: OPERACIONES 
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3menu.png)
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3palabra1.png)
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3palabra2.png)
+![](https://github.com/aigora/twQ103_2122-mai-work/blob/master/images/images/prueba3palabra.png)
+### NIVEL DIFÍCIL 
 
 ##### PRUEBA 2: ENIGMAS
 
