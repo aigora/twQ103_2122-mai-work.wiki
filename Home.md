@@ -106,22 +106,29 @@ FIN DEL SCAPE ROOM
 
 `int operacionesmat()`
 Esta funcion contiene el desarrollo de la primera prueba: Operaciones matemáticas.
+
 `int enigmas ()`
 Esta funcion contiene el desarrollo de la segunda prueba: Enigmas.
+
 `int palabdes()`
 Esta funcion contiene el desarrollo de la tercera prueba: Palabras desordenadas.
+
 `int dadosiguales()`
 Esta funcion contiene el desarrollo de la cuarta prueba: Números aleatorios.
+
 `int letraperdida ()`
 Esta funcion contiene el desarrollo de la última prueba: Letra pérdida.
 
 ### LIBRERÍAS UTILIZADAS
 <stdlib.h>
 Se utiliza de manera estándar, con frecuencia, en la asignación de punteros de memoria.
+
 <stdio.h>
 Es el archivo de cabecera que contiene las definiciones de las macros, las constantes,
-las declaraciones de funciones de la biblioteca estándar del lenguaje de programación C
+las declaraciones de funciones de la biblioteca estándar del lenguaje de programación C.
+
 <math.h>
 Se utiliza para definir varias funciones matemáticas y macros.
+
 <time.h> 
-Se utiliza para generar números extravagantes, en el ejercicio 4
+Se utiliza para generar números extravagantes, en el ejercicio 4.
